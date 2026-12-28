@@ -6,12 +6,12 @@ FREEdom ADV develops Windows-first software for people who want control over the
 
 ## Available software
 
-- [Apex Neural Studio](https://github.com/markaboucher61-hash/Apex-Neural-Studio)   our existing offline AI workspace. See its own project for the current Demo and Pro options.
+- [Apex Neural Studio](https://github.com/markaboucher61-hash/Apex-Neural-Studio)  - our existing offline AI workspace. See its own project for the current Demo and Pro options.
 - [Official company website](https://freedomadv.pages.dev/)
 
-## Upcoming product catalogue
+## Available product catalogue (19 utilities)
 
-These nineteen separate proprietary utilities are currently being prepared for customer release. Planned launch price: **US$19.99 one-time per product**. They are not available to buy or download from this catalogue yet. Release availability and delivery instructions will be announced after product-specific validation.
+These nineteen separate proprietary Windows utilities are now released as developer-tested packages at **US$19.99 one-time per product**. Full protected cloud delivery and archive checksum verification passed. Independent clean-host acceptance is not yet verified; see each product's scope and prerequisites. Purchase at the [official product catalogue](https://freedomadv.pages.dev/products). Delivery follows manual PayPal transaction verification; the one-use download link is issued privately.
 
 | Product | Intended use | Scope and requirements |
 |---|---|---|
@@ -37,6 +37,6 @@ These nineteen separate proprietary utilities are currently being prepared for c
 
 ## Ownership and availability
 
-This repository contains public product information only. It does not contain application source code, binaries, customer data or payment links. The underlying applications remain proprietary; no rights to their source or ownership are granted by this catalogue. Each product will have its own end-user terms when released.
+This repository contains public product information only. It does not contain application source code, binaries, customer data or payment links. The underlying applications remain proprietary; no rights to their source or ownership are granted by this catalogue. Each purchased version includes its own end-user terms.
 
 Copyright 2026 Mark Anthony Boucher / FREEdom ADV. All rights reserved.
